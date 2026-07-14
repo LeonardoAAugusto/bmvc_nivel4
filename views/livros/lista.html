@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca Pessoal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="topo__marca">
+      <span class="topo__selo">&#128214;</span>
+      <div>
+        <h1 class="topo__titulo">Biblioteca Pessoal</h1>
+        <p class="topo__subtitulo">{{ total }} livro(s) catalogado(s)</p>
+      </div>
+    </div>
+    <div class="topo__acoes">
+      <span class="pill-status pill-status--ligado">&#8635; atualização automática</span>
+      <span class="topo__usuario">olá, {{ usuario_nome }}</span>
+      <a href="/livros/novo" class="botao botao--primario">+ novo livro</a>
+      <a href="/logout" class="botao botao--secundario">sair</a>
+    </div>
+  </header>
+
+  <main class="estante">
+    {{ fichas }}
+  </main>
+
+  <footer class="rodape">
+    <p>Biblioteca Pessoal &mdash; CRUD + login + atualização automática (polling), feito com framework BMVC próprio (Python puro, 100% orientado a objetos).</p>
+  </footer>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

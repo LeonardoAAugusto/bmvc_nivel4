@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ titulo_pagina }} — Biblioteca Pessoal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="topo__marca">
+      <span class="topo__selo">&#128214;</span>
+      <div>
+        <h1 class="topo__titulo">{{ titulo_pagina }}</h1>
+        <p class="topo__subtitulo">preencha a ficha do livro</p>
+      </div>
+    </div>
+    <a href="/livros" class="botao botao--secundario">&larr; voltar à estante</a>
+  </header>
+
+  <main class="pagina-form">
+    <form class="ficha-form" action="{{ acao_form }}" method="POST">
+
+      <label class="campo">
+        <span>Título</span>
+        <input type="text" name="titulo" value="{{ titulo_val }}" placeholder="Ex: O Nome do Vento" required>
+      </label>
+
+      <label class="campo">
+        <span>Autor</span>
+        <input type="text" name="autor" value="{{ autor_val }}" placeholder="Ex: Patrick Rothfuss" required>
+      </label>
+
+      <label class="campo">
+        <span>Gênero</span>
+        <input type="text" name="genero" value="{{ genero_val }}" placeholder="Ex: Fantasia" required>
+      </label>
+
+      <label class="campo">
+        <span>Status de leitura</span>
+        <select name="status">
+          {{ opcoes_status }}
+        </select>
+      </label>
+
+      <label class="campo">
+        <span>Nota (0 a 5)</span>
+        <input type="number" name="nota" min="0" max="5" value="{{ nota_val }}">
+      </label>
+
+      <button type="submit" class="botao botao--primario botao--largo">{{ texto_botao }}</button>
+    </form>
+  </main>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

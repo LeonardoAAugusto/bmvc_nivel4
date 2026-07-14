@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar — Biblioteca Pessoal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="corpo-login">
+
+  <main class="cartao-login">
+    <div class="cartao-login__selo">&#128214;</div>
+    <h1 class="cartao-login__titulo">Biblioteca Pessoal</h1>
+    <p class="cartao-login__subtitulo">Área restrita — entre para acessar sua estante.</p>
+
+    {{ mensagem_erro }}
+
+    <form class="ficha-form" action="/login" method="POST">
+      <label class="campo">
+        <span>Usuário</span>
+        <input type="text" name="usuario" placeholder="admin" required autofocus>
+      </label>
+
+      <label class="campo">
+        <span>Senha</span>
+        <input type="password" name="senha" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" required>
+      </label>
+
+      <button type="submit" class="botao botao--primario botao--largo">Entrar</button>
+    </form>
+
+    <p class="cartao-login__dica">
+      Usuário de demonstração: <strong>admin</strong> &middot; senha: <strong>estudos123</strong>
+    </p>
+  </main>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

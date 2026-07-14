@@ -1,0 +1,10 @@
+[
+  {
+    "login": "admin",
+    "senha": {
+      "hash": "6dff5dabf04cf5f7d572a3da5e7646abf5fac2d303092d7e23bb436bf4158ca6",
+      "salt": "f1982a1e5fdeb2ea5da40b072d3b39ee"
+    },
+    "nome": "Administrador(a)"
+  }
+]
