@@ -95,34 +95,4 @@ bmvc-nivel4/
 | POST   | /livros/atualizar/<id>            | **sim**    | Atualiza um livro (Update)              |
 | POST   | /livros/deletar/<id>              | **sim**    | Remove um livro (Delete)                |
 
-## Como rodar
-
-Requisito: apenas Python 3.10+ (nenhuma dependência externa).
-
-```bash
-python3 server.py
-```
-
 Acesse: http://127.0.0.1:8000/login
-
-## Como testar a atualização automática
-
-1. Rode o servidor e faça login.
-2. Abra `http://127.0.0.1:8000/livros` em **duas abas** (ou dois
-   navegadores) lado a lado, ambas logadas.
-3. Numa aba, cadastre, edite ou remova um livro.
-4. Em alguns segundos, veja a outra aba atualizar sozinha, sem apertar F5.
-
-## Como subir para o GitHub (repositório público)
-
-```bash
-git init
-git add .
-git commit -m "BMVC Nivel 4 - Biblioteca Pessoal com Login e atualizacao automatica"
-git branch -M main
-git remote add origin https://github.com/SEU_USUARIO/bmvc-nivel4.git
-git push -u origin main
-```
-
-Confirme em **Settings > General** que o repositório está como **Public**
-antes de colar o link na entrega.
